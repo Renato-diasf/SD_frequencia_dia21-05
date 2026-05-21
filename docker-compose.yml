@@ -1,0 +1,26 @@
+version: '3.8'
+services:
+  node1:
+    build: .
+    environment:
+      - NODE_ID=1
+      - NODE_IDS=1,2,3,4
+    container_name: node1
+  node2:
+    build: .
+    environment:
+      - NODE_ID=2
+      - NODE_IDS=1,2,3,4
+    container_name: node2
+  node3:
+    build: .
+    environment:
+      - NODE_ID=3
+      - NODE_IDS=1,2,3,4
+    container_name: node3
+  node4:
+    build: .
+    environment:
+      - NODE_ID=4
+      - NODE_IDS=1,2,3,4
+    container_name: node4
